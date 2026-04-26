@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/state_estimators/state_estimators.egg-info
+writing ../../build/state_estimators/state_estimators.egg-info/PKG-INFO
+writing dependency_links to ../../build/state_estimators/state_estimators.egg-info/dependency_links.txt
+writing entry points to ../../build/state_estimators/state_estimators.egg-info/entry_points.txt
+writing requirements to ../../build/state_estimators/state_estimators.egg-info/requires.txt
+writing top-level names to ../../build/state_estimators/state_estimators.egg-info/top_level.txt
+writing manifest file '../../build/state_estimators/state_estimators.egg-info/SOURCES.txt'
+reading manifest file '../../build/state_estimators/state_estimators.egg-info/SOURCES.txt'
+writing manifest file '../../build/state_estimators/state_estimators.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib/state_estimators
+copying state_estimators/state_estimator.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib/state_estimators
+copying state_estimators/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib/state_estimators
+running install
+running install_lib
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators
+copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib/state_estimators/state_estimator.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators
+copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build/lib/state_estimators/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators
+byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators/state_estimator.py to state_estimator.cpython-312.pyc
+byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/share/ament_index
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/share/ament_index/resource_index
+creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/share/ament_index/resource_index/packages
+copying resource/state_estimators -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/share/ament_index/resource_index/packages
+copying package.xml -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/share/state_estimators
+running install_egg_info
+Copying ../../build/state_estimators/state_estimators.egg-info to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators-0.0.0-py3.12.egg-info
+running install_scripts
+Installing state_estimator_node script to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/state_estimators
+writing list of installed files to '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/install.log'

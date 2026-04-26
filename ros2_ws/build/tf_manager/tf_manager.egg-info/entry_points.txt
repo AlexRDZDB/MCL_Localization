@@ -1,0 +1,2 @@
+[console_scripts]
+tf_manager_node = tf_manager.tf_manager:main

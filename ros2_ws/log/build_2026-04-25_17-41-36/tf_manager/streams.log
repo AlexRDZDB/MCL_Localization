@@ -1,0 +1,37 @@
+[0.867s] Invoking command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/tf_manager': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_manager build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log --single-version-externally-managed install_data
+[1.040s] running egg_info
+[1.040s] creating ../../build/tf_manager/tf_manager.egg-info
+[1.051s] writing ../../build/tf_manager/tf_manager.egg-info/PKG-INFO
+[1.052s] writing dependency_links to ../../build/tf_manager/tf_manager.egg-info/dependency_links.txt
+[1.052s] writing entry points to ../../build/tf_manager/tf_manager.egg-info/entry_points.txt
+[1.052s] writing requirements to ../../build/tf_manager/tf_manager.egg-info/requires.txt
+[1.052s] writing top-level names to ../../build/tf_manager/tf_manager.egg-info/top_level.txt
+[1.052s] writing manifest file '../../build/tf_manager/tf_manager.egg-info/SOURCES.txt'
+[1.076s] reading manifest file '../../build/tf_manager/tf_manager.egg-info/SOURCES.txt'
+[1.076s] writing manifest file '../../build/tf_manager/tf_manager.egg-info/SOURCES.txt'
+[1.076s] running build
+[1.077s] running build_py
+[1.077s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build
+[1.077s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib
+[1.077s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib/tf_manager
+[1.077s] copying tf_manager/tf_manager.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib/tf_manager
+[1.077s] copying tf_manager/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib/tf_manager
+[1.077s] running install
+[1.081s] running install_lib
+[1.092s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager
+[1.092s] copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib/tf_manager/tf_manager.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager
+[1.092s] copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build/lib/tf_manager/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager
+[1.093s] byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager/tf_manager.py to tf_manager.cpython-312.pyc
+[1.093s] byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager/__init__.py to __init__.cpython-312.pyc
+[1.093s] running install_data
+[1.094s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/share/ament_index
+[1.094s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/share/ament_index/resource_index
+[1.094s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/share/ament_index/resource_index/packages
+[1.094s] copying resource/tf_manager -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/share/ament_index/resource_index/packages
+[1.094s] copying package.xml -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/share/tf_manager
+[1.094s] running install_egg_info
+[1.108s] Copying ../../build/tf_manager/tf_manager.egg-info to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager-0.0.0-py3.12.egg-info
+[1.109s] running install_scripts
+[1.196s] Installing tf_manager_node script to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/tf_manager
+[1.196s] writing list of installed files to '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log'
+[1.242s] Invoked command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/tf_manager' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_manager build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log --single-version-externally-managed install_data

@@ -1,0 +1,21 @@
+[0.806s] Invoking command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/tf_manager': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_manager build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log --single-version-externally-managed install_data
+[0.971s] running egg_info
+[0.982s] writing ../../build/tf_manager/tf_manager.egg-info/PKG-INFO
+[0.982s] writing dependency_links to ../../build/tf_manager/tf_manager.egg-info/dependency_links.txt
+[0.982s] writing entry points to ../../build/tf_manager/tf_manager.egg-info/entry_points.txt
+[0.982s] writing requirements to ../../build/tf_manager/tf_manager.egg-info/requires.txt
+[0.982s] writing top-level names to ../../build/tf_manager/tf_manager.egg-info/top_level.txt
+[1.004s] reading manifest file '../../build/tf_manager/tf_manager.egg-info/SOURCES.txt'
+[1.005s] writing manifest file '../../build/tf_manager/tf_manager.egg-info/SOURCES.txt'
+[1.005s] running build
+[1.005s] running build_py
+[1.005s] running install
+[1.009s] running install_lib
+[1.020s] running install_data
+[1.021s] running install_egg_info
+[1.032s] removing '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager-0.0.0-py3.12.egg-info' (and everything under it)
+[1.032s] Copying ../../build/tf_manager/tf_manager.egg-info to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages/tf_manager-0.0.0-py3.12.egg-info
+[1.033s] running install_scripts
+[1.126s] Installing tf_manager_node script to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/tf_manager
+[1.126s] writing list of installed files to '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log'
+[1.160s] Invoked command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/tf_manager' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/tf_manager/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_manager build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/tf_manager/install.log --single-version-externally-managed install_data

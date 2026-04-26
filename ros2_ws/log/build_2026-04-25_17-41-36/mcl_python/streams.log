@@ -1,0 +1,35 @@
+[0.866s] Invoking command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/mcl_python': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mcl_python build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/install.log --single-version-externally-managed install_data
+[1.044s] running egg_info
+[1.044s] creating ../../build/mcl_python/mcl_python.egg-info
+[1.055s] writing ../../build/mcl_python/mcl_python.egg-info/PKG-INFO
+[1.055s] writing dependency_links to ../../build/mcl_python/mcl_python.egg-info/dependency_links.txt
+[1.055s] writing requirements to ../../build/mcl_python/mcl_python.egg-info/requires.txt
+[1.055s] writing top-level names to ../../build/mcl_python/mcl_python.egg-info/top_level.txt
+[1.055s] writing manifest file '../../build/mcl_python/mcl_python.egg-info/SOURCES.txt'
+[1.079s] reading manifest file '../../build/mcl_python/mcl_python.egg-info/SOURCES.txt'
+[1.080s] writing manifest file '../../build/mcl_python/mcl_python.egg-info/SOURCES.txt'
+[1.080s] running build
+[1.080s] running build_py
+[1.080s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build
+[1.080s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib
+[1.080s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib/mcl_python
+[1.080s] copying mcl_python/mcl_node.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib/mcl_python
+[1.080s] copying mcl_python/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib/mcl_python
+[1.080s] running install
+[1.085s] running install_lib
+[1.096s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python
+[1.096s] copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib/mcl_python/mcl_node.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python
+[1.096s] copying /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build/lib/mcl_python/__init__.py -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python
+[1.097s] byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python/mcl_node.py to mcl_node.cpython-312.pyc
+[1.097s] byte-compiling /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python/__init__.py to __init__.cpython-312.pyc
+[1.098s] running install_data
+[1.098s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/share/ament_index
+[1.098s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/share/ament_index/resource_index
+[1.098s] creating /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/share/ament_index/resource_index/packages
+[1.098s] copying resource/mcl_python -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/share/ament_index/resource_index/packages
+[1.098s] copying package.xml -> /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/share/mcl_python
+[1.098s] running install_egg_info
+[1.111s] Copying ../../build/mcl_python/mcl_python.egg-info to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages/mcl_python-0.0.0-py3.12.egg-info
+[1.112s] running install_scripts
+[1.204s] writing list of installed files to '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/install.log'
+[1.246s] Invoked command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/mcl_python' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/mcl_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mcl_python build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/mcl_python/install.log --single-version-externally-managed install_data

@@ -1,0 +1,21 @@
+[0.794s] Invoking command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/state_estimators': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/state_estimators build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/install.log --single-version-externally-managed install_data
+[0.954s] running egg_info
+[0.964s] writing ../../build/state_estimators/state_estimators.egg-info/PKG-INFO
+[0.964s] writing dependency_links to ../../build/state_estimators/state_estimators.egg-info/dependency_links.txt
+[0.964s] writing entry points to ../../build/state_estimators/state_estimators.egg-info/entry_points.txt
+[0.964s] writing requirements to ../../build/state_estimators/state_estimators.egg-info/requires.txt
+[0.964s] writing top-level names to ../../build/state_estimators/state_estimators.egg-info/top_level.txt
+[0.986s] reading manifest file '../../build/state_estimators/state_estimators.egg-info/SOURCES.txt'
+[0.987s] writing manifest file '../../build/state_estimators/state_estimators.egg-info/SOURCES.txt'
+[0.987s] running build
+[0.987s] running build_py
+[0.987s] running install
+[0.991s] running install_lib
+[1.002s] running install_data
+[1.002s] running install_egg_info
+[1.015s] removing '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators-0.0.0-py3.12.egg-info' (and everything under it)
+[1.015s] Copying ../../build/state_estimators/state_estimators.egg-info to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages/state_estimators-0.0.0-py3.12.egg-info
+[1.015s] running install_scripts
+[1.098s] Installing state_estimator_node script to /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/state_estimators
+[1.099s] writing list of installed files to '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/install.log'
+[1.125s] Invoked command in '/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/src/state_estimators' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/install/state_estimators/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/state_estimators build --build-base /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/build install --record /home/alejandro-rodriguez/Desktop/TE3003B/Modulo3-Ceron/MCL_Localiazation/ros2_ws/build/state_estimators/install.log --single-version-externally-managed install_data

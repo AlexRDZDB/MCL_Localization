@@ -1,0 +1,6 @@
+source;share/state_estimators/hook/pythonpath.ps1
+source;share/state_estimators/hook/pythonpath.dsv
+source;share/state_estimators/hook/pythonpath.sh
+source;share/state_estimators/hook/ament_prefix_path.ps1
+source;share/state_estimators/hook/ament_prefix_path.dsv
+source;share/state_estimators/hook/ament_prefix_path.sh

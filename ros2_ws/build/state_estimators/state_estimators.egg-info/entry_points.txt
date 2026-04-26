@@ -1,0 +1,2 @@
+[console_scripts]
+state_estimator_node = state_estimators.state_estimator:main
