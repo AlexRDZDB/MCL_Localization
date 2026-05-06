@@ -29,6 +29,7 @@ setup(
     entry_points={
         'console_scripts': [
             'mcl_node = mcl_python.mcl_node:main',
+            'mcl_python = mcl_python.mcl_python:main',
         ],
     },
 )

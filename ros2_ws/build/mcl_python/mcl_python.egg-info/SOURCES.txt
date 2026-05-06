@@ -11,6 +11,7 @@ setup.py
 maps/MonteCarloMap.png
 mcl_python/__init__.py
 mcl_python/mcl_node.py
+mcl_python/mcl_python.py
 resource/mcl_python
 test/test_copyright.py
 test/test_flake8.py
