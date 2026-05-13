@@ -35,7 +35,7 @@ class StateEstimator(Node):
         # Subscribers
         self.cmd_vel_subscriber = self.create_subscription(
             msg_type=Twist,  # Replace with appropriate message type
-            topic='cmd_vel',
+            topic='/robot/velocity',
             callback=self.cmd_vel_callback,
             qos_profile=10
         )
